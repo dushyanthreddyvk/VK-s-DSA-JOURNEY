@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/dushyanthreddyvk/Contains-Duplicate-217/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/dushyanthreddyvk/Contains-Duplicate-217/tree/master/0169-majority-element) |
+| [0643-maximum-average-subarray-i](https://github.com/dushyanthreddyvk/Contains-Duplicate-217/tree/master/0643-maximum-average-subarray-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -27,4 +28,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/dushyanthreddyvk/Contains-Duplicate-217/tree/master/0169-majority-element) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/dushyanthreddyvk/Contains-Duplicate-217/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
